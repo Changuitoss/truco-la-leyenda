@@ -1,6 +1,6 @@
 # truco-la-leyenda
 
-Sitio de Truco La Leyenda en GitHub Pages: landing, soporte y política de privacidad.
+Textos del sitio de Truco La Leyenda: landing, soporte y política de privacidad. Se publican en la web del estudio (`deeply-mutated.com/truco-la-leyenda/`), no en GitHub Pages de este repo.
 
 - `index.html`: landing y soporte (sirve como *Support URL* del App Store)
 - `privacy.html`: política de privacidad en español e inglés (sirve como *Privacy Policy URL* de los dos stores)
